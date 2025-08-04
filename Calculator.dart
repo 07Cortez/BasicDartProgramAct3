@@ -1,39 +1,14 @@
-import 'dart:io';
-
 void main() {
-  print('--- Calculator ---');
+  print('---- Calculator ----\n');
 
-  int num1, num2;
-  print('Enter First Number:');
-  num1 = int.parse(stdin.readLineSync()!);
-  print('Enter Second Number:');
-  num2 = int.parse(stdin.readLineSync()!);
-  
-  String choice = operandChoice();
-  num answer = 0.0; 
+  int a = 36;
+  int b = 19;
 
-  if (choice == '+') {
-    answer = num1 + num2;
-    print('The sum is = $answer');
-  } else if (choice == '-') {
-    answer = num1 - num2;
-    print('The diff is = $answer');
-  } else if (choice == '*') {
-    answer = num1 * num2;
-    print('The mul is = $answer');
-  } else if (choice == '/') {
-    if (num2 != 0) {
-      answer = num1 / num2;
-      print('The div is = $answer');
-    } else {
-      print('Error: Division by zero is not allowed.');
-    }
-  } else {
-    print('Invalid operator selected.');
-  }
-}
+  print('First Number: $a');
+  print('Second Number: $b\n');
 
-String operandChoice() {
-  print('Choose an operator (+, -, *, /):');
-  return stdin.readLineSync()!;
+  print('The Add $a + $b = ${a + b}\n');
+  print('The Sub $a - $b = ${a - b}\n');
+  print('The Mul $a * $b = ${a * b}\n');
+  print('The Div $a / $b = ${a / b}\n');
 }
